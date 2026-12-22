@@ -1,0 +1,71 @@
+import type { DivisionOption, MaterialItem } from '../types';
+
+export const INITIAL_MATERIALS: MaterialItem[] = [
+  {
+    id: '20mm-vsi',
+    name: '20 MM VSI',
+    category: 'Coarse Aggregate',
+    rate: 650,
+    unit: 'ton',
+    note: 'Confirm specification, source, quantity and location.',
+    selected: false,
+    qty: 10,
+  },
+  {
+    id: '6mm',
+    name: '6 MM',
+    category: 'Small Aggregate',
+    rate: 600,
+    unit: 'ton',
+    note: 'Confirm description, source, quantity and location.',
+    selected: false,
+    qty: 10,
+  },
+  {
+    id: 'dust',
+    name: 'Dust',
+    category: 'Fines',
+    rate: 600,
+    unit: 'ton',
+    note: 'Confirm exact product and intended requirement.',
+    selected: false,
+    qty: 10,
+  },
+  {
+    id: 'air-wash',
+    name: 'Air Wash',
+    category: 'Confirm Grade',
+    rate: 650,
+    unit: 'ton',
+    note: 'Confirm exact product/grade and availability.',
+    selected: false,
+    qty: 10,
+  },
+  {
+    id: 'm-sand',
+    name: 'M-Sand',
+    category: 'Fine',
+    rate: 750,
+    unit: 'ton',
+    note: 'Confirm type, application and quality requirements.',
+    selected: false,
+    qty: 10,
+  },
+  {
+    id: 'p-sand',
+    name: 'P-Sand',
+    category: 'Fine',
+    rate: 900,
+    unit: 'ton',
+    note: 'Confirm type, application and quality requirements.',
+    selected: false,
+    qty: 10,
+  },
+];
+
+export const DIVISION_OPTIONS: DivisionOption[] = [
+  'Material Supply (NDI-YY-MAT)',
+  'Earthworks (NDI-YY-EAR)',
+  'Construction (NDI-YY-CON)',
+  'Combined Project (All Divisions)',
+];
